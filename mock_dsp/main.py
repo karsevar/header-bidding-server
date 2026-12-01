@@ -17,14 +17,19 @@ if mock_dsp_id is not None and mock_dsp_id not in DSP_CONFIGS:
 
 app = FastAPI()
 
-exchange = getenv("EXCHANGE", "chartboost")
+exchange = getenv("EXCHANGE", mock_dsp_id or "chartboost")
+
+
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
 
 
 @app.post("/bid", response_model=BidResponse)
 async def bid(request: BidRequest):
     config = DSP_CONFIGS.get(exchange)
 
-    if config is None or (mock_dsp_id is not None and dsp_id != mock_dsp_id):
+    if config is None or (mock_dsp_id is not None and exchange != mock_dsp_id):
         raise HTTPException(
             status_code=404,
             detail="DSP Not Found"
@@ -60,4 +65,5 @@ async def bid(request: BidRequest):
 
 
 if __name__ == "__main__":
-    uvicorn.run(app, port=8081)
+    uvicorn.run(app, host="0.0.0.0" if getenv("SERVER_PORT") else "127.0.0.1",
+                port=int(getenv("SERVER_PORT", "8081")))
