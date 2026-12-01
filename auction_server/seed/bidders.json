@@ -1,0 +1,40 @@
+{
+    "verve": {
+        "bidder_id": "verve",
+        "name": "Verve",
+        "enabled": true,
+        "endpoint": "http://dsp-verve:8000/bid",
+        "timeout_ms": 150,
+        "ortb_version": "2.5",
+        "supported_formats": [
+            "banner",
+            "interstitial",
+            "rewarded"
+        ]
+    },
+    "chartboost": {
+        "bidder_id": "chartboost",
+        "name": "Chartboost",
+        "enabled": true,
+        "endpoint": "http://dsp-chartboost:8000/bid",
+        "timeout_ms": 200,
+        "ortb_version": "2.5",
+        "supported_formats": [
+            "banner",
+            "interstitial",
+            "rewarded"
+        ]
+    },
+    "vungle": {
+        "bidder_id": "vungle",
+        "name": "Vungle",
+        "enabled": true,
+        "endpoint": "http://dsp-vungle:8000/bid",
+        "timeout_ms": 180,
+        "ortb_version": "2.5",
+        "supported_formats": [
+            "interstitial",
+            "rewarded"
+        ]
+    }
+}

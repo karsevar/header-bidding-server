@@ -1,0 +1,124 @@
+{
+    "app-001": {
+        "app_id": "app-001",
+        "name": "Word Quest",
+        "bundle": "com.example.wordquest",
+        "publisher_id": "pub-001",
+        "platform": "android",
+        "enabled": true,
+        "bidders": {
+            "verve": {
+                "enabled": true,
+                "app_id": "verve-app-1001"
+            },
+            "chartboost": {
+                "enabled": true,
+                "app_id": "cb-app-2001"
+            },
+            "vungle": {
+                "enabled": true,
+                "app_id": "vungle-app-3001"
+            }
+        },
+        "placements": {
+            "banner-001": {
+                "placement_id": "banner-001",
+                "name": "Home Screen Banner",
+                "enabled": true,
+                "format": "banner",
+                "bidfloor": 0.25,
+                "currency": "USD",
+                "width": 320,
+                "height": 50,
+                "bidders": {
+                    "verve": {
+                        "enabled": true,
+                        "placement_id": "verve-zone-101"
+                    },
+                    "chartboost": {
+                        "enabled": true,
+                        "placement_id": "cb-location-201"
+                    }
+                }
+            },
+            "rewarded-001": {
+                "placement_id": "rewarded-001",
+                "name": "Extra Coins Reward",
+                "enabled": true,
+                "format": "rewarded",
+                "bidfloor": 2.00,
+                "currency": "USD",
+                "bidders": {
+                    "verve": {
+                        "enabled": true,
+                        "placement_id": "verve-zone-102"
+                    },
+                    "chartboost": {
+                        "enabled": true,
+                        "placement_id": "cb-location-202"
+                    },
+                    "vungle": {
+                        "enabled": true,
+                        "placement_id": "vungle-placement-301"
+                    }
+                }
+            }
+        }
+    },
+    "app-002": {
+        "app_id": "app-002",
+        "name": "Drift Legends",
+        "bundle": "com.example.driftlegends",
+        "publisher_id": "pub-002",
+        "platform": "ios",
+        "enabled": true,
+        "bidders": {
+            "chartboost": {
+                "enabled": true,
+                "app_id": "cb-app-2002"
+            },
+            "vungle": {
+                "enabled": true,
+                "app_id": "vungle-app-3002"
+            }
+        },
+        "placements": {
+            "interstitial-002": {
+                "placement_id": "interstitial-002",
+                "name": "Post Race Interstitial",
+                "enabled": true,
+                "format": "interstitial",
+                "bidfloor": 1.25,
+                "currency": "USD",
+                "bidders": {
+                    "chartboost": {
+                        "enabled": true,
+                        "placement_id": "cb-location-203"
+                    },
+                    "vungle": {
+                        "enabled": true,
+                        "placement_id": "vungle-placement-302"
+                    }
+                }
+            },
+            "rewarded-002": {
+                "placement_id": "rewarded-002",
+                "name": "Double Race Rewards",
+                "enabled": true,
+                "format": "rewarded",
+                "bidfloor": 3.00,
+                "currency": "USD",
+                "bidders": {
+                    "chartboost": {
+                        "enabled": false,
+                        "placement_id": "cb-location-204"
+                    },
+                    "vungle": {
+                        "enabled": true,
+                        "placement_id": "vungle-placement-303"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -11,7 +11,8 @@ dependencies = [
     "pydantic (>=2.14.4,<3.0.0)",
     "asyncio (>=4.0.0,<5.0.0)",
     "fastapi[standard] (>=0.165.0,<0.166.0)",
-    "dependency-injector[yaml] (>=4.49.1,<5.0.0)"
+    "dependency-injector[yaml] (>=4.49.1,<5.0.0)",
+    "redis (>=8.2.0,<9.0.0)"
 ]
 
 
