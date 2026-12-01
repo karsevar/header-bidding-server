@@ -1,0 +1,33 @@
+services:
+
+  auction-server:
+    volumes:
+      - ./auction_server:/app/auction_server
+      - ./shared:/app/shared
+
+    environment:
+      DEBUG: "true"
+
+  dsp-chartboost:
+    volumes:
+      - ./mock_dsp:/app/mock_dsp
+      - ./shared:/app/shared
+
+    environment:
+      DEBUG: "true"
+
+  dsp-vungle:
+    volumes:
+      - ./mock_dsp:/app/mock_dsp
+      - ./shared:/app/shared
+
+    environment:
+      DEBUG: "true"
+
+  dsp-verve:
+    volumes:
+      - ./mock_dsp:/app/mock_dsp
+      - ./shared:/app/shared
+
+    environment:
+      DEBUG: "true"
