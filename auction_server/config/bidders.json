@@ -1,0 +1,36 @@
+[
+    {
+        "id": "chartboost",
+        "name": "Mock Chartboost",
+        "adapter": "openrtb",
+        "endpoint": "http://dsp-chartboost:8000/bid",
+        "timeout_ms": 100,
+        "supported_formats": [
+            "banner",
+            "video"
+        ],
+        "params": {
+            "app_id": "mock-app-123"
+        }
+    },
+    {
+        "id": "vungle",
+        "name": "Mock Vungle",
+        "adapter": "openrtb",
+        "endpoint": "http://dsp-vungle:8000/bid",
+        "timeout_ms": 120,
+        "supported_formats": [
+            "video"
+        ]
+    },
+    {
+        "id": "verve",
+        "name": "Mock Verve",
+        "adapter": "openrtb",
+        "endpoint": "http://dsp-verve:8000/bid",
+        "timeout_ms": 80,
+        "supported_formats": [
+            "banner"
+        ]
+    }
+]
