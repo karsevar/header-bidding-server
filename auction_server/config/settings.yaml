@@ -1,0 +1,14 @@
+server:
+  port: 8080
+  debug: false
+
+http:
+  max_clients: 200
+
+auction:
+  default_timeout_ms: 150
+  max_timeout_ms: 250
+  response_buffer_ms: 10
+  currency: USD
+
+  
